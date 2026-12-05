@@ -1,0 +1,22 @@
+{
+  "0": {
+    "etiqueta": "Nuevos de bajo gasto",
+    "descripcion": "300 clientes (25% de la base). Antigüedad media 4 meses, recencia 27 días, 2.5 compras, gasto medio USD 108, satisfacción 3.85.",
+    "oferta": "Bono de bienvenida de 15 % para la segunda compra y guía de productos según su categoría favorita. Meta: segunda compra en 30 días."
+  },
+  "1": {
+    "etiqueta": "En riesgo de abandono",
+    "descripcion": "268 clientes (22% de la base). Antigüedad media 15 meses, recencia 194 días, 5.5 compras, gasto medio USD 467, satisfacción 3.02.",
+    "oferta": "Campaña de reactivación con 15 % de descuento válido 14 días, enviada por su canal principal, y una encuesta breve para conocer la causa de la inactividad."
+  },
+  "2": {
+    "etiqueta": "Leales regulares",
+    "descripcion": "398 clientes (33% de la base). Antigüedad media 15 meses, recencia 47 días, 8.6 compras, gasto medio USD 678, satisfacción 4.23.",
+    "oferta": "Cupón de recompra del 10 % en su categoría favorita y envío gratis desde un monto moderado. Recomendar un producto de una categoría complementaria."
+  },
+  "3": {
+    "etiqueta": "VIP de alto valor",
+    "descripcion": "230 clientes (19% de la base). Antigüedad media 29 meses, recencia 14 días, 17.4 compras, gasto medio USD 2,500, satisfacción 4.68.",
+    "oferta": "Programa de lealtad exclusivo: acceso anticipado a lanzamientos, envío gratis sin mínimo y asesor de compra personalizado. No usar descuentos masivos; el valor está en el servicio."
+  }
+}
